@@ -1,0 +1,61 @@
+/* PMS Pretty Recipes — recipe lists and the featured-recipe card. */
+.pmsrp-collection{--pmsrp-accent:#b4532a;--pmsrp-ink:#1f2328;--pmsrp-muted:#6b6f76;--pmsrp-line:#e7e1d8;--pmsrp-soft:#faf7f2;--pmsrp-radius:18px;color:var(--pmsrp-ink);margin-block:1.5rem}
+.pmsrp-collection *,.pmsrp-teaser *{box-sizing:border-box}
+.pmsrp-collection__grid{list-style:none;margin:0;padding:0;display:grid;gap:2rem 1.75rem;grid-template-columns:repeat(var(--pmsrp-cols,3),minmax(0,1fr))}
+.pmsrp-collection--cols-1{--pmsrp-cols:1}.pmsrp-collection--cols-2{--pmsrp-cols:2}.pmsrp-collection--cols-3{--pmsrp-cols:3}.pmsrp-collection--cols-4{--pmsrp-cols:4}
+.pmsrp-entry{margin:0;padding:0;min-width:0;position:relative}
+.pmsrp-entry__media{display:block;position:relative;aspect-ratio:4/3;border-radius:var(--pmsrp-radius);overflow:hidden;background:var(--pmsrp-soft)}
+.pmsrp-entry__media img,.pmsrp-entry__image{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s ease}
+.pmsrp-entry:hover .pmsrp-entry__media img{transform:scale(1.04)}
+.pmsrp-entry__placeholder{display:block;width:100%;height:100%;background:linear-gradient(135deg,var(--pmsrp-soft),var(--pmsrp-line))}
+.pmsrp-entry__rating{position:absolute;top:.85rem;left:.85rem;background:#fff;color:var(--pmsrp-ink);border-radius:999px;padding:.3rem .7rem;font-size:.85rem;font-weight:700;line-height:1.2;box-shadow:0 2px 8px rgba(0,0,0,.12)}
+.pmsrp-entry__rating span{color:#f5b301}
+.pmsrp-entry__body{padding-top:1rem}
+.pmsrp-entry__cat{margin:0 0 .35rem;color:var(--pmsrp-accent);font-weight:700;font-size:.9rem;line-height:1.3}
+.pmsrp-entry__title{margin:0;font-size:1.3rem;line-height:1.3;font-weight:700}
+.pmsrp-entry__title a{color:inherit;text-decoration:none}
+.pmsrp-entry__title a:hover{color:var(--pmsrp-accent)}
+.pmsrp-entry__meta{list-style:none;margin:.75rem 0 0;padding:0;display:flex;flex-wrap:wrap;gap:.35rem 1.1rem;color:var(--pmsrp-muted);font-size:.9rem}
+.pmsrp-entry__meta li{display:inline-flex;align-items:center;gap:.35rem;margin:0}
+.pmsrp-icon{flex:none;opacity:.8}
+.pmsrp-entry__stars{margin:.3rem 0 0;color:#f5b301;letter-spacing:.1em;font-size:.95rem}
+.pmsrp-entry__summary{margin:.6rem 0 0;color:var(--pmsrp-muted);font-size:.95rem;line-height:1.55}
+.pmsrp-collection__empty{color:var(--pmsrp-muted)}
+.pmsrp-collection__filter{display:flex;flex-wrap:wrap;gap:.5rem;margin:0 0 1.5rem}
+.pmsrp-collection__filter a{display:inline-block;padding:.45rem 1rem;border:1px solid var(--pmsrp-line);border-radius:999px;color:var(--pmsrp-ink);text-decoration:none;font-size:.92rem;line-height:1.2;background:#fff}
+.pmsrp-collection__filter a:hover{border-color:var(--pmsrp-accent);color:var(--pmsrp-accent)}
+.pmsrp-collection__filter a[aria-current]{background:var(--pmsrp-accent);border-color:var(--pmsrp-accent);color:#fff}
+.pmsrp-collection__pages{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:.4rem;margin-top:2.5rem}
+.pmsrp-collection__pages a,.pmsrp-collection__pages span[aria-current]{min-width:2.5rem;padding:.5rem .85rem;border:1px solid var(--pmsrp-line);border-radius:999px;text-align:center;text-decoration:none;color:var(--pmsrp-ink);line-height:1.2}
+.pmsrp-collection__pages a:hover{border-color:var(--pmsrp-accent);color:var(--pmsrp-accent)}
+.pmsrp-collection__pages span[aria-current]{background:var(--pmsrp-accent);border-color:var(--pmsrp-accent);color:#fff}
+.pmsrp-collection__gap{color:var(--pmsrp-muted)}
+.pmsrp-collection.is-loading .pmsrp-collection__grid{opacity:.5;transition:opacity .2s}
+.pmsrp-collection a:focus:not(:focus-visible),.pmsrp-teaser a:focus:not(:focus-visible){outline:none}
+.pmsrp-collection a:focus-visible,.pmsrp-teaser a:focus-visible{outline:2px solid var(--pmsrp-accent);outline-offset:2px}
+@media (max-width:900px){.pmsrp-collection--cols-3,.pmsrp-collection--cols-4{--pmsrp-cols:2}}
+@media (max-width:560px){.pmsrp-collection__grid{--pmsrp-cols:1!important;grid-template-columns:1fr}}
+
+/* Featured recipe in a post */
+.pmsrp-teaser{--pmsrp-accent:#b4532a;--pmsrp-ink:#1f2328;--pmsrp-muted:#6b6f76;--pmsrp-line:#e7e1d8;--pmsrp-soft:#faf7f2;display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:1.5rem;align-items:center;margin-block:2rem;padding:1rem;border:1px solid var(--pmsrp-line);border-radius:18px;background:#fff;color:var(--pmsrp-ink)}
+.pmsrp-teaser--stack{grid-template-columns:1fr;max-width:420px}
+.pmsrp-teaser__media{display:block;aspect-ratio:4/3;border-radius:12px;overflow:hidden;background:var(--pmsrp-soft)}
+.pmsrp-teaser__media img{width:100%;height:100%;object-fit:cover;display:block}
+.pmsrp-teaser__body{padding:.25rem .5rem .25rem 0}
+.pmsrp-teaser__eyebrow{margin:0 0 .3rem;color:var(--pmsrp-accent);font-weight:700;font-size:.85rem;text-transform:uppercase;letter-spacing:.06em}
+.pmsrp-teaser__title{margin:0;font-size:1.35rem;font-weight:700;line-height:1.3}
+.pmsrp-teaser__title a{color:inherit;text-decoration:none}
+.pmsrp-teaser__summary{margin:.5rem 0 0;color:var(--pmsrp-muted);line-height:1.55}
+.pmsrp-teaser__meta{margin:.6rem 0 0;color:var(--pmsrp-muted);font-size:.92rem}
+.pmsrp-teaser__rating{color:var(--pmsrp-ink);font-weight:700;margin-right:.5rem}
+.pmsrp-teaser__rating span{color:#f5b301}
+.pmsrp-teaser__button{display:inline-block;margin-top:1rem;padding:.6rem 1.2rem;border-radius:999px;background:var(--pmsrp-accent);color:#fff!important;text-decoration:none!important;font-weight:600;line-height:1.2}
+.pmsrp-teaser__button:hover{filter:brightness(.92)}
+@media (max-width:560px){.pmsrp-teaser{grid-template-columns:1fr}.pmsrp-teaser__body{padding:0 .25rem .25rem}}
+/* Classic-theme archive (templates/archive.php): its own column and safe side margins, whatever the theme wraps around it. */
+.pmsrp-archive{box-sizing:border-box;width:100%;max-width:1200px;margin-inline:auto;padding:clamp(24px,4vw,56px) clamp(16px,4vw,40px)}
+.pmsrp-archive__head{margin:0 0 clamp(20px,3vw,36px)}
+.pmsrp-archive__title{margin:0;line-height:1.15}
+.pmsrp-archive__description{margin-top:.75rem;max-width:70ch;color:var(--pmsrp-muted,#6b6f76)}
+.pmsrp-archive__description p{margin:0 0 .6em}
+.pmsrp-archive .pmsrp-collection{margin-block:0}

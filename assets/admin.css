@@ -1,0 +1,144 @@
+/* PMS Pretty Recipes — settings page in the common PMS layout (same structure as PMS Chat AI). */
+.pmsrp-admin{max-width:1440px;padding-right:12px;color:#07070c;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+.pmsrp-admin__hero{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:20px 0 18px;padding:0 20px 0 0;background:#fff;border:1px solid #e2e5ed;border-radius:16px;box-shadow:0 4px 20px #07070c05}
+.pmsrp-admin__hero>div{display:flex;align-items:center;gap:8px}
+.pmsrp-admin__mark{display:flex;flex-shrink:0;box-sizing:border-box;width:190px;height:124px;padding:25px;align-items:center;justify-content:center;background:#fff;border-radius:12px}
+.pmsrp-admin__mark img{display:block;max-width:100%;max-height:100%;width:auto;height:auto}
+.pmsrp-admin__hero h2{margin:0 0 6px;color:#07070c;font-size:22px;letter-spacing:-.04em;line-height:1.25}
+.pmsrp-admin__hero p{margin:0;color:#64748b;line-height:1.6}
+.pmsrp-admin__notices{display:grid;gap:12px;margin:0 0 20px}
+.pmsrp-admin__notices:empty{display:none}
+.pmsrp-admin__notices .notice{margin:0}
+.pmsrp-admin__layout{display:grid;grid-template-columns:minmax(190px,max-content) minmax(0,1fr);gap:24px}
+.pmsrp-tabs{display:flex;flex-direction:column;gap:4px;height:max-content;position:sticky;top:42px}
+.pmsrp-tabs a{padding:13px 18px;border-radius:8px;color:#334155;font-size:13px;font-weight:500;text-decoration:none;white-space:nowrap}
+.pmsrp-tabs a:hover{background:#f1f5f9}
+.pmsrp-tabs a.is-active{background:#efe6f9;color:#79459b;font-weight:650}
+.pmsrp-tabs a:focus-visible{outline:2px solid #79459b;outline-offset:2px}
+.pmsrp-panel{min-width:0}
+.pmsrp-card{box-sizing:border-box;margin-bottom:20px;padding:24px;background:#fff;border:1px solid #e2e5ed;border-radius:16px}
+.pmsrp-card h3{margin:0 0 10px;font-size:16px}
+.pmsrp-card>p:last-child{margin-bottom:0}
+.pmsrp-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:20px}
+.pmsrp-stat{display:flex;flex-direction:column;gap:6px}
+.pmsrp-stat span{color:#64748b}
+.pmsrp-stat strong{font-size:28px;line-height:1.2;letter-spacing:-.03em}
+.pmsrp-buttons{display:flex;flex-wrap:wrap;gap:10px}
+.pmsrp-slug label{display:block;margin-bottom:8px;font-weight:600}
+.pmsrp-slug span{display:flex;flex-wrap:wrap;align-items:center;gap:6px}
+.pmsrp-slug input{min-height:40px;border-radius:8px}
+.pmsrp-check{display:flex;gap:10px;align-items:center;line-height:1.4}
+.pmsrp-color{display:flex;flex-wrap:wrap;align-items:center;gap:12px}
+.pmsrp-color label{font-weight:600}
+.pmsrp-color input{width:56px;height:40px;padding:2px;border:1px solid #cbd1df;border-radius:8px;background:#fff;cursor:pointer}
+.pmsrp-check input{flex:0 0 auto;width:18px;height:18px;min-height:0;margin:0}
+.pmsrp-table{margin-top:8px;border-radius:12px;overflow:hidden}
+.pmsrp-table td,.pmsrp-table th{vertical-align:middle}
+.pmsrp-table form{margin:0}
+/* A wide table scrolls inside the card on phones instead of widening the page. */
+.pmsrp-table-scroll{overflow-x:auto;margin-top:8px;border-radius:12px}
+.pmsrp-table-scroll>.pmsrp-table{margin-top:0;min-width:520px}
+.pmsrp-facts{display:flex;flex-wrap:wrap;gap:10px;margin:12px 0;padding:0;list-style:none}
+.pmsrp-facts li{margin:0;padding:6px 12px;background:#efe6f9;border-radius:999px;color:#673b84;font-weight:600}
+.pmsrp-card .notice.inline{margin:8px 0}
+/* Settings forms: label above its field with a gap, even rhythm between fields, side controls kept apart. */
+.pmsrp-admin .pmsrp-card p{margin:0 0 20px}
+.pmsrp-admin .pmsrp-card>p:last-child,.pmsrp-admin .pmsrp-card p:last-child{margin-bottom:0}
+.pmsrp-admin .pmsrp-card h3+p.description{margin-bottom:22px}
+.pmsrp-admin .pmsrp-card p>label:first-child:not(.pmsrp-check){display:block;margin:0 0 8px}
+.pmsrp-admin .pmsrp-card p>label:first-child:not(.pmsrp-check)+br{display:none}
+.pmsrp-admin .pmsrp-card :is(select,input[type=text],input[type=password],input[type=url]){min-height:42px;border-radius:8px;vertical-align:middle}
+.pmsrp-admin .pmsrp-card :is(input[type=password],input[type=text])+label{display:inline-flex;align-items:center;gap:8px;margin-left:20px;vertical-align:middle}
+.pmsrp-admin .pmsrp-card textarea+br+.description,.pmsrp-admin .pmsrp-card .description{line-height:1.55}
+/* A hint under any field: its own line, clear of the field. */
+.pmsrp-admin .pmsrp-card :is(input,select,textarea)+br:has(+.description),.pmsrp-admin .pmsrp-card textarea+br{display:none}
+.pmsrp-admin .pmsrp-card :is(input,select,textarea)+br+.description,.pmsrp-admin .pmsrp-card :is(input,select,textarea)+.description{display:block;margin-top:10px}
+/* In-place loading of tabs and forms. */
+.pmsrp-admin .pmsrp-panel{transition:opacity .12s ease}
+.pmsrp-admin.is-loading .pmsrp-panel{opacity:.55;pointer-events:none}
+.pmsrp-admin .pmsrp-panel:focus{outline:0}
+/* A row of buttons (and a link) with even gaps. */
+.pmsrp-admin .pmsrp-card p:has(>.button){display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.pmsrp-admin .pmsrp-card p:has(>.button)>a:not(.button){margin-left:6px}
+/* Native checkboxes in the PMS colour: WordPress's drawn tick made them grow when ticked. */
+.pmsrp-admin input[type=checkbox]{-webkit-appearance:auto;appearance:auto;box-sizing:border-box;flex:none;width:18px;height:18px;min-width:18px;margin:0!important;padding:0;border:0;box-shadow:none;accent-color:#79459b;vertical-align:middle}
+.pmsrp-admin input[type=checkbox]::before{content:none!important;display:none!important}
+.pmsrp-admin .pmsrp-card p>label:has(input[type=checkbox]):not(.pmsrp-check){display:inline-flex;align-items:center;gap:8px}
+@media (max-width:782px){
+  .pmsrp-admin .pmsrp-card :is(input[type=password],input[type=text])+label{display:flex;margin:12px 0 0}
+  .pmsrp-admin .pmsrp-card :is(select,input[type=text],input[type=password]){width:100%;max-width:100%;min-height:44px}
+}
+@media (max-width:960px){
+  .pmsrp-admin__layout{grid-template-columns:1fr}
+  .pmsrp-tabs{position:static;flex-direction:row;overflow:auto}
+  .pmsrp-admin__hero{flex-direction:column;align-items:flex-start;padding:0 20px 20px}
+  .pmsrp-admin__hero>div{flex-direction:column;align-items:flex-start}
+  .pmsrp-admin__mark{width:160px;height:96px;padding:20px 0;justify-content:flex-start}
+}
+@media (max-width:782px){
+  .pmsrp-admin{padding-right:0}
+  .pmsrp-card{padding:18px}
+  .pmsrp-slug input{min-height:44px;width:100%}
+}
+/* Focus: no frames on click or tap. Keyboard users still get a clear focus mark (accessibility). */
+.pmsrp-admin :is(a,button,.button,input,select,textarea,summary):focus:not(:focus-visible){outline:none!important;box-shadow:none!important}
+.pmsrp-admin :is(input[type=text],input[type=password],input[type=url],input[type=number],input[type=search],select,textarea):focus{outline:none!important;box-shadow:none!important;border-color:#79459b!important}
+.pmsrp-admin input[type=range],.pmsrp-admin input[type=range]:focus,.pmsrp-admin input[type=range]:focus-visible{outline:none!important;box-shadow:none!important;border:0!important;background:transparent}
+.pmsrp-admin input[type=range]:focus-visible::-webkit-slider-thumb{box-shadow:0 0 0 4px rgba(121,69,155,.25)}
+.pmsrp-admin input[type=range]:focus-visible::-moz-range-thumb{box-shadow:0 0 0 4px rgba(121,69,155,.25)}
+.pmsrp-admin input[type=checkbox]:focus:not(:focus-visible),.pmsrp-admin input[type=radio]:focus:not(:focus-visible){outline:none!important;box-shadow:none!important}
+.pmsrp-admin :is(a,button,.button,summary):focus-visible{outline:2px solid #79459b;outline-offset:2px;box-shadow:none!important}
+/* File field in PMS style: the native control stays for the form and keyboard, its look is replaced. */
+.pmsrp-admin .pmsrp-file{display:inline-flex;align-items:center;gap:12px;flex-wrap:wrap;position:relative}
+.pmsrp-admin .pmsrp-file input[type=file]{position:absolute;width:1px;height:1px;opacity:0;overflow:hidden;clip-path:inset(50%)}
+.pmsrp-admin .pmsrp-file label.button{margin:0!important;display:inline-flex!important;align-items:center;cursor:pointer}
+.pmsrp-admin .pmsrp-file input[type=file]:focus-visible+label.button{outline:2px solid #79459b;outline-offset:2px}
+.pmsrp-admin .pmsrp-file__name{color:#64748b;font-size:13px;word-break:break-all}
+.pmsrp-admin .pmsrp-file+br+.description{display:block;margin-top:10px}
+/* Space between a form's save button and the next card, on every tab. */
+.pmsrp-admin form+.pmsrp-card,.pmsrp-admin form+section.pmsrp-card,.pmsrp-admin form+form{margin-top:24px}
+.pmsrp-admin .pmsrp-blocks td{padding:12px 14px;vertical-align:top}
+.pmsrp-admin .pmsrp-blocks td:first-child{width:1%;white-space:nowrap;padding-right:28px}
+.pmsrp-admin .pmsrp-card .pmsrp-blocks__archive{margin:16px 0 0}
+/* Colour swatch (Settings accent and the Pro card designer). */
+.pmsrp-swatch{display:flex;align-items:center;gap:12px;padding:10px 12px;border:1px solid #e7e9f0;border-radius:12px;background:#fafbfc;cursor:pointer;transition:border-color .15s,background .15s}
+.pmsrp-swatch:hover{border-color:#d6c6e6;background:#fff}
+.pmsrp-swatch:focus-within{border-color:#79459b;background:#fff}
+.pmsrp-swatch__dot{position:relative;flex:none;width:34px;height:34px;border-radius:50%;box-shadow:inset 0 0 0 1px rgba(7,7,12,.12),0 1px 2px rgba(7,7,12,.08);overflow:hidden}
+.pmsrp-swatch__dot input[type=color]{position:absolute;inset:-8px;width:calc(100% + 16px);height:calc(100% + 16px);padding:0;border:0!important;background:none;cursor:pointer;box-shadow:none!important;outline:none!important}
+.pmsrp-swatch__dot input[type=color]::-webkit-color-swatch-wrapper{padding:0}
+.pmsrp-swatch__dot input[type=color]::-webkit-color-swatch{border:0;border-radius:0}
+.pmsrp-swatch__dot input[type=color]::-moz-color-swatch{border:0}
+.pmsrp-swatch__text{display:grid;gap:2px;min-width:0}
+.pmsrp-swatch__text strong{font-size:13px;font-weight:600;color:#07070c}
+.pmsrp-swatch__text code{padding:0;background:none;font-size:11.5px;color:#64748b;letter-spacing:.02em}
+.pmsrp-admin .pmsrp-card .pmsrp-swatch-row{max-width:340px;margin:0 0 20px}
+/* Select arrow well inside the right edge (WordPress puts it at 5px). */
+.pmsrp-admin select{padding-right:36px!important;background-position:right 12px top 55%!important}
+
+/* Import: “Convert all” progress and export buttons. */
+.pmsrp-bulk{margin-top:16px}
+.pmsrp-bulk__progress{display:flex;align-items:center;gap:12px;margin-top:8px}
+.pmsrp-bulk__progress progress{width:100%;max-width:420px;height:10px;accent-color:#2271b1}
+.pmsrp-inline-form{margin:0 0 20px}
+/* Get started checklist */
+.pmsrp-onboarding{border-color:#d9c8ec;background:linear-gradient(180deg,#fbf8ff,#fff 120px)}
+.pmsrp-onboarding__head{display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px;margin-bottom:8px}
+.pmsrp-onboarding__head h3{margin:0}
+.pmsrp-onboarding__progress{color:#61708a;font-size:13px}
+.pmsrp-onboarding__head progress{flex:1 1 160px;max-width:260px;height:8px;border:0;border-radius:99px;overflow:hidden;background:#efe6f9;-webkit-appearance:none;appearance:none}
+.pmsrp-onboarding__head progress::-webkit-progress-bar{background:#efe6f9}
+.pmsrp-onboarding__head progress::-webkit-progress-value{background:#79459b;border-radius:99px}
+.pmsrp-onboarding__head progress::-moz-progress-bar{background:#79459b}
+.pmsrp-onboarding__steps{list-style:none;margin:0;padding:0;display:grid;gap:0}
+.pmsrp-onboarding__step{display:grid;grid-template-columns:28px minmax(0,1fr);gap:12px;margin:0;padding:14px 0;border-top:1px solid #eef0f5}
+.pmsrp-onboarding__step:first-child{border-top:0}
+.pmsrp-onboarding__step p{margin:6px 0 0;color:#3c434a}
+.pmsrp-onboarding__step .pmsrp-buttons{margin-top:12px}
+.pmsrp-onboarding__tick{display:grid;place-items:center;width:24px;height:24px;margin-top:-1px;border:2px solid #c9b3e2;border-radius:50%;color:#fff;font-size:13px;font-weight:700;line-height:1}
+.pmsrp-onboarding__step.is-done .pmsrp-onboarding__tick{background:#79459b;border-color:#79459b}
+.pmsrp-onboarding__step.is-done strong{color:#61708a;text-decoration:line-through;text-decoration-color:#c9b3e2}
+.pmsrp-onboarding__codes code{display:inline-block;margin:2px 6px 2px 0;padding:4px 8px;border-radius:6px;background:#f7f3fc;user-select:all}
+.pmsrp-onboarding__hide,.pmsrp-onboarding__show{margin:8px 0 0;font-size:13px}
+.pmsrp-onboarding__show{margin:0 0 16px}
+.pmsrp-radios{margin:.4em 0 .8em 1.8em;padding:0;border:0}.pmsrp-radios legend{padding:0;margin-bottom:.2em;font-weight:600}.pmsrp-radios p{margin:.3em 0}

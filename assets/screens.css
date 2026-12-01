@@ -1,0 +1,95 @@
+/* PMS Pretty Recipes — recipe list and taxonomy screens in the PMS admin style (on top of pms-admin-theme.css). */
+/* As on PMScripts.com: the bar sits under the Screen Options tab, which keeps its native place. */
+body.pmsrp-screen #wpbody-content .pmsrp-section-nav{clear:both;margin:30px 20px 0 0;padding:14px 18px;box-sizing:border-box}
+body.pmsrp-screen #screen-meta-links{margin:0 20px 16px 0}
+body.pmsrp-screen .pmsrp-section-nav strong{margin-bottom:10px;font-size:14px}
+body.pmsrp-screen .pmsrp-section-nav>div{gap:8px}
+body.pmsrp-screen .pmsrp-section-nav .button{min-height:36px;padding:4px 14px;line-height:24px}
+body.pmsrp-screen .wrap{margin-top:24px}
+body.pmsrp-screen .wrap>h1{margin:0 0 4px;padding:0}
+body.pmsrp-screen .wrap>.search-form{margin:0 0 16px}
+body.pmsrp-screen .wrap>.search-form .search-box{float:none;justify-content:flex-end;margin:0}
+body.pmsrp-screen #col-container{clear:both;display:flex;gap:24px;align-items:flex-start}
+body.pmsrp-screen #col-left{float:none;flex:0 0 34%;width:auto;max-width:460px}
+body.pmsrp-screen #col-right{float:none;flex:1;width:auto;min-width:0}
+body.pmsrp-screen #col-left .col-wrap,body.pmsrp-screen #col-right .col-wrap{padding:0}
+body.pmsrp-screen .wrap .tablenav{height:auto;margin:0 0 12px;padding:0;display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+body.pmsrp-screen .wrap .tablenav.bottom{margin:12px 0 0}
+body.pmsrp-screen .wrap .tablenav .tablenav-pages{margin:0 0 0 auto;float:none;line-height:40px}
+body.pmsrp-screen .wrap .tablenav br.clear{display:none}
+body.pmsrp-screen .wrap .tablenav .actions select{height:40px;min-height:40px}
+body.pmsrp-screen .form-wrap .form-field p,body.pmsrp-screen .form-wrap .form-field .description{margin:6px 0 0;font-size:12.5px;line-height:1.5}
+body.pmsrp-screen .wrap>h1,body.pmsrp-screen .wrap h1.wp-heading-inline{font-size:24px;font-weight:700;letter-spacing:-.02em;color:var(--pms-ink)}
+body.pmsrp-screen .wrap .page-title-action{min-height:36px;padding:4px 14px;margin-left:10px;top:-3px}
+/* Fields */
+body.pmsrp-screen .wrap :is(input[type=text],input[type=search],input[type=number],input[type=url],select,textarea){box-sizing:border-box;border:1px solid #cfc3de;border-radius:8px;background:#fff;color:var(--pms-ink)}
+body.pmsrp-screen .wrap :is(input[type=text],input[type=search],input[type=number],input[type=url],select){min-height:40px}
+body.pmsrp-screen .wrap select{padding-right:28px}
+body.pmsrp-screen .wrap :is(.tablenav,.search-box) .button{min-height:40px;padding:4px 14px;line-height:24px}
+body.pmsrp-screen .wrap .search-box{display:flex;gap:8px;align-items:center}
+body.pmsrp-screen .wrap .tablenav .actions{display:flex;flex-wrap:wrap;gap:8px;align-items:center;max-width:100%}
+body.pmsrp-screen .wrap .tablenav .actions select{max-width:100%;min-width:0}
+body.pmsrp-screen .wrap .tablenav .actions select{float:none;margin:0}
+body.pmsrp-screen .wrap .description,body.pmsrp-screen .wrap .form-field p{color:var(--pms-muted)}
+/* Add form, edit form and table as PMS cards */
+body.pmsrp-screen #col-left .form-wrap,body.pmsrp-screen #edittag{box-sizing:border-box;padding:24px;background:#fff;border:1px solid var(--pms-line);border-radius:var(--pms-radius)}
+body.pmsrp-screen #edittag{max-width:960px;margin-top:12px}
+body.pmsrp-screen .form-wrap h2{margin:0 0 12px;font-size:16px;font-weight:700}
+body.pmsrp-screen .form-wrap .form-field{margin:0 0 20px;padding:0}
+body.pmsrp-screen .form-wrap .form-field label{display:block;margin-bottom:6px;font-weight:600;color:var(--pms-ink)}
+body.pmsrp-screen .form-wrap .form-field :is(input[type=text],textarea,select){width:100%}
+body.pmsrp-screen .form-wrap .form-field input[type=checkbox]{width:auto}
+body.pmsrp-screen .form-wrap p.submit{margin:8px 0 0;padding:0}
+body.pmsrp-screen #edittag .form-table th{padding:14px 16px 14px 0;font-weight:600;color:var(--pms-ink)}
+body.pmsrp-screen #edittag .form-table td{padding:10px 0}
+body.pmsrp-screen #edittag .edit-tag-actions{display:flex;gap:16px;align-items:center;margin-top:12px}
+body.pmsrp-screen .wrap .wp-list-table{border:1px solid var(--pms-line);border-radius:var(--pms-radius);border-collapse:separate;border-spacing:0;overflow:hidden;box-shadow:none;background:#fff}
+body.pmsrp-screen .wrap .wp-list-table :is(thead,tfoot) :is(th,td){background:#faf8fd;border-color:var(--pms-line);color:var(--pms-muted);font-weight:600}
+body.pmsrp-screen .wrap .wp-list-table :is(thead,tfoot) a{color:var(--pms-muted)}
+body.pmsrp-screen .wrap .wp-list-table :is(thead,tfoot) a:hover{color:var(--pms-brand)}
+body.pmsrp-screen .wrap .wp-list-table tbody :is(th,td){padding-top:12px;padding-bottom:12px}
+body.pmsrp-screen .wrap .wp-list-table.striped>tbody>:nth-child(odd){background:#fcfbfe}
+body.pmsrp-screen .wrap .wp-list-table :is(.row-title,.column-name strong a){color:var(--pms-ink)!important;font-weight:600}
+body.pmsrp-screen .wrap .wp-list-table :is(.row-title,.column-name strong a):hover{color:var(--pms-brand)!important}
+body.pmsrp-screen .wrap .row-actions a{color:var(--pms-brand)}
+body.pmsrp-screen .wrap .row-actions .delete a,body.pmsrp-screen .wrap .row-actions .trash a{color:#b42318}
+body.pmsrp-screen .wrap .subsubsub{margin:8px 0}
+body.pmsrp-screen .wrap .subsubsub a.current{color:var(--pms-brand);font-weight:600}
+body.pmsrp-screen .wrap .wp-list-table .column-posts{width:90px}
+@media (max-width:782px){
+  body.pmsrp-screen #wpbody-content .pmsrp-section-nav{margin:16px 10px 0 0}
+  body.pmsrp-screen #col-container{display:block}
+  body.pmsrp-screen #col-left{max-width:none;margin-bottom:20px}
+  body.pmsrp-screen .pmsrp-section-nav .button{min-height:44px}
+  body.pmsrp-screen #col-left .form-wrap,body.pmsrp-screen #edittag{padding:18px}
+}
+/* Compact checkbox groups and the private ingredient library (no public slug or description). */
+/* Checkbox groups: a real label above, boxes and text on one line, no growth when ticked. */
+body.pmsrp-screen .pmsrp-field-label{display:block;margin:0 0 10px;font-weight:600;color:var(--pms-ink)}
+body.pmsrp-screen #edittag th .pmsrp-field-label{margin:0}
+body.pmsrp-screen .pmsrp-checks{display:flex;flex-wrap:wrap;gap:10px 18px;margin:0;padding:0;border:0;min-width:0}
+body.pmsrp-screen :is(#col-left,#edittag) :is(.pmsrp-checks label,label.pmsrp-check-label){display:inline-flex!important;align-items:center;gap:8px;margin:0!important;font-weight:400;line-height:1.3;color:var(--pms-ink);cursor:pointer}
+body.pmsrp-screen :is(#col-left,#edittag) input[type=checkbox]{-webkit-appearance:auto;appearance:auto;box-sizing:border-box;flex:none;width:18px!important;height:18px!important;min-width:18px;margin:0!important;padding:0;border:0;box-shadow:none;accent-color:var(--pms-brand);vertical-align:middle}
+body.pmsrp-screen :is(#col-left,#edittag) input[type=checkbox]::before{content:none!important;display:none!important}
+body.pmsrp-screen :is(#col-left,#edittag) input[type=checkbox]:focus-visible{outline:2px solid var(--pms-brand);outline-offset:2px}
+body.pmsrp-screen.taxonomy-pmsrp_ingredient :is(.term-slug-wrap,.term-description-wrap){display:none}
+/* Alignment: the bar spans the content width; core's clearfix must not become a flex item; search sits beside the title. */
+body.pmsrp-screen #wpbody-content .pmsrp-section-nav{max-width:none;margin-left:2px}
+body.pmsrp-screen #col-container::after{display:none}
+body.pmsrp-screen.edit-tags-php .wrap>h1{min-height:40px;display:flex;align-items:center}
+body.pmsrp-screen.edit-tags-php .wrap>.search-form{float:right;margin:-44px 0 0;position:relative}
+body.pmsrp-screen.edit-tags-php #col-container{padding-top:20px}
+@media (max-width:782px){
+  body.pmsrp-screen.edit-tags-php .wrap>.search-form{float:none;margin:12px 0 0}
+  body.pmsrp-screen #wpbody-content .pmsrp-section-nav{margin-left:0}
+}
+@media (max-width:782px){
+  body.pmsrp-screen .wrap .search-box{display:flex!important;gap:8px;position:static;width:100%;margin:0 0 12px;float:none}
+  body.pmsrp-screen .wrap .search-box input[type=search]{flex:1;width:auto!important;min-width:0;margin:0}
+  body.pmsrp-screen .wrap .search-box .button{flex:none;margin:0;min-height:44px}
+}
+/* Focus: no frames on click or tap; keyboard users keep a focus mark. */
+body.pmsrp-screen .wrap :is(a,button,.button,input,select,textarea):focus:not(:focus-visible),body.pmsrp-screen .pmsrp-section-nav a:focus:not(:focus-visible){outline:none!important;box-shadow:none!important}
+body.pmsrp-screen .wrap :is(input[type=text],input[type=search],input[type=number],input[type=url],select,textarea):focus{outline:none!important;box-shadow:none!important;border-color:var(--pms-brand)!important}
+/* Select arrow well inside the right edge on the recipe list and category screens. */
+body.pmsrp-screen select{padding-right:36px!important;background-position:right 12px top 55%!important}

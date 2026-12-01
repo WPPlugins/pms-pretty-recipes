@@ -1,0 +1,2236 @@
+# Copyright (C) 2026 PMS
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: PMS Pretty Recipes 0.2.1\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/pms-pretty-recipes\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-11-27T10:15:01+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: pms-pretty-recipes\n"
+
+#. Plugin Name of the plugin
+#: pms-pretty-recipes.php
+msgid "PMS Pretty Recipes"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: pms-pretty-recipes.php
+msgid "https://pmscripts.com/pretty-recipes/"
+msgstr ""
+
+#. Description of the plugin
+#: pms-pretty-recipes.php
+msgid "Recipe cards with an ingredient library, scalable servings, metric and US units, cook mode and recipe structured data."
+msgstr ""
+
+#. Author of the plugin
+#: pms-pretty-recipes.php
+msgid "PMS"
+msgstr ""
+
+#. Author URI of the plugin
+#: pms-pretty-recipes.php
+msgid "https://pmscripts.com"
+msgstr ""
+
+#: includes/class-admin.php:22
+#: includes/class-admin.php:64
+msgid "Recipe cards with an ingredient library, scalable servings and cook mode."
+msgstr ""
+
+#: includes/class-admin.php:36
+#: includes/class-admin.php:42
+#: includes/class-screens.php:61
+#: assets/blocks.js:54
+#: assets/blocks.js:132
+msgid "Settings"
+msgstr ""
+
+#: includes/class-admin.php:42
+msgid "Overview"
+msgstr ""
+
+#: includes/class-admin.php:42
+msgid "Import"
+msgstr ""
+
+#: includes/class-admin.php:48
+#: includes/class-onboarding.php:47
+msgid "Card design"
+msgstr ""
+
+#: includes/class-admin.php:57
+#: includes/class-admin.php:164
+#: includes/class-import.php:500
+#: includes/class-import.php:515
+#: includes/class-onboarding.php:98
+#: includes/class-onboarding.php:108
+#: includes/class-transfer.php:160
+#: includes/class-transfer.php:336
+#: includes/class-transfer.php:349
+#: includes/import/class-import-page.php:187
+msgid "You are not allowed to manage PMS Pretty Recipes."
+msgstr ""
+
+#: includes/class-admin.php:67
+msgid "Settings saved."
+msgstr ""
+
+#: includes/class-admin.php:69
+#: includes/class-screens.php:67
+msgid "PMS Pretty Recipes sections"
+msgstr ""
+
+#: includes/class-admin.php:89
+msgid "Published recipes"
+msgstr ""
+
+#: includes/class-admin.php:90
+msgid "Drafts"
+msgstr ""
+
+#: includes/class-admin.php:91
+msgid "Ingredients in the library"
+msgstr ""
+
+#: includes/class-admin.php:95
+#: includes/class-admin.php:106
+#: includes/class-blocks.php:54
+#: includes/class-content.php:16
+#: includes/class-content.php:25
+#: assets/blocks.js:100
+msgid "Recipes"
+msgstr ""
+
+#: includes/class-admin.php:95
+msgid "Write the introduction in the editor and fill in the recipe card below it."
+msgstr ""
+
+#: includes/class-admin.php:96
+#: includes/class-content.php:18
+#: includes/class-onboarding.php:35
+#: includes/class-screens.php:54
+msgid "Add recipe"
+msgstr ""
+
+#: includes/class-admin.php:97
+#: includes/class-content.php:24
+#: includes/class-screens.php:53
+msgid "All recipes"
+msgstr ""
+
+#: includes/class-admin.php:98
+#: includes/class-import.php:641
+#: includes/class-ingredients.php:27
+msgid "Ingredient library"
+msgstr ""
+
+#: includes/class-admin.php:106
+msgid "A grid of recipe cards on any page: choose columns, categories, order and page numbers."
+msgstr ""
+
+#: includes/class-admin.php:107
+#: includes/class-blocks.php:46
+#: assets/blocks.js:55
+msgid "Featured recipe"
+msgstr ""
+
+#: includes/class-admin.php:107
+msgid "A small card in a blog post that links to the recipe page — good for “5 dinner ideas” posts."
+msgstr ""
+
+#: includes/class-admin.php:108
+#: includes/class-blocks.php:38
+#: includes/class-content.php:17
+#: includes/class-privacy.php:51
+#: templates/card.php:33
+#: templates/teaser.php:17
+#: assets/blocks.js:33
+#: assets/blocks.js:55
+msgid "Recipe"
+msgstr ""
+
+#: includes/class-admin.php:108
+#: includes/class-blocks.php:39
+msgid "The whole recipe card inside a post or page."
+msgstr ""
+
+#: includes/class-admin.php:109
+#: includes/class-search.php:240
+msgid "Recipe search"
+msgstr ""
+
+#: includes/class-admin.php:109
+msgid "A search field that suggests recipes while the visitor types. Shortcode: [pms_recipe_search]."
+msgstr ""
+
+#: includes/class-admin.php:113
+msgid "Blocks"
+msgstr ""
+
+#: includes/class-admin.php:113
+msgid "In the block editor click + and type “recipe”; in other editors (Elementor, classic) use the [pms_recipes] shortcode. You can also link a recipe in any text: type its name in the link field."
+msgstr ""
+
+#: includes/class-admin.php:117
+msgid "All recipes as a grid of cards:"
+msgstr ""
+
+#: includes/class-admin.php:123
+msgid "Recipe address"
+msgstr ""
+
+#: includes/class-admin.php:126
+msgid "Address of recipe pages"
+msgstr ""
+
+#. translators: %s: address for the site language, for example /przepisy
+#: includes/class-admin.php:129
+#, php-format
+msgid "Your own address. The address for the site language is %s."
+msgstr ""
+
+#: includes/class-admin.php:130
+msgid "Use the address for the site language again"
+msgstr ""
+
+#: includes/class-admin.php:132
+msgid "The address follows the site language (for example /recipes/, /przepisy/, /recept/). Type another one to keep it fixed."
+msgstr ""
+
+#: includes/class-admin.php:134
+msgid "Changing the address moves every recipe URL. Old addresses do not redirect automatically."
+msgstr ""
+
+#: includes/class-admin.php:135
+msgid "Blog feed and archives"
+msgstr ""
+
+#: includes/class-admin.php:135
+msgid "Show recipes in the RSS feed and in author and date archives, like posts."
+msgstr ""
+
+#: includes/class-admin.php:136
+#: templates/tiles.php:64
+msgid "Recipe pages"
+msgstr ""
+
+#: includes/class-admin.php:136
+msgid "Let readers rate recipes and write reviews."
+msgstr ""
+
+#: includes/class-admin.php:136
+msgid "Review form"
+msgstr ""
+
+#: includes/class-admin.php:136
+msgid "Built-in form: stars and tags, sent without reloading the page."
+msgstr ""
+
+#: includes/class-admin.php:136
+msgid "WordPress comment form with stars: works with social login plugins (Google, Facebook) and shows ordinary comments next to reviews."
+msgstr ""
+
+#: includes/class-admin.php:136
+msgid "Also show the theme’s comment section and previous/next links under recipes (reviews and more recipes are already in the card)."
+msgstr ""
+
+#: includes/class-admin.php:136
+msgid "Show the recipe archive and category pages as a grid of recipe cards."
+msgstr ""
+
+#: includes/class-admin.php:137
+msgid "Show a “Jump to recipe” link above the introduction."
+msgstr ""
+
+#: includes/class-admin.php:137
+msgid "Show a “Save to Pinterest” button on recipe cards (a plain link: nothing is loaded from Pinterest until it is clicked)."
+msgstr ""
+
+#: includes/class-admin.php:138
+msgid "Automatic recipe list"
+msgstr ""
+
+#: includes/class-admin.php:139
+msgid "Page with all recipes"
+msgstr ""
+
+#: includes/class-admin.php:139
+msgid "Choose your own page to show recipes on it instead: put the Recipes block or [pms_recipes] on that page. The recipe address then leads to it."
+msgstr ""
+
+#: includes/class-admin.php:140
+msgid "Removing the plugin"
+msgstr ""
+
+#: includes/class-admin.php:140
+msgid "Delete the plugin settings when the plugin is deleted. Recipes and the ingredient library are always kept."
+msgstr ""
+
+#: includes/class-admin.php:141
+msgid "Save settings"
+msgstr ""
+
+#: includes/class-admin.php:151
+msgid "Appearance"
+msgstr ""
+
+#: includes/class-admin.php:153
+msgid "Accent colour of the recipe card"
+msgstr ""
+
+#: includes/class-admin.php:155
+msgid "The free version shows a small “Powered by PMS” link under each recipe card. PMS Pretty Recipes Pro can hide it."
+msgstr ""
+
+#: includes/class-admin.php:157
+msgid "Show a small “Powered by PMS” link under each recipe card."
+msgstr ""
+
+#: includes/class-admin.php:160
+msgid "Save design"
+msgstr ""
+
+#: includes/class-blocks.php:47
+msgid "A small card with the photo, time and rating that links to the recipe page."
+msgstr ""
+
+#: includes/class-blocks.php:55
+msgid "A list of recipes: choose the look, columns, categories and order."
+msgstr ""
+
+#: includes/class-blocks.php:134
+msgid "Recipe archive"
+msgstr ""
+
+#: includes/class-blocks.php:135
+msgid "All recipes as a list of cards."
+msgstr ""
+
+#. translators: %s: dish, cuisine or diet
+#: includes/class-blocks.php:141
+#, php-format
+msgid "Recipes: %s"
+msgstr ""
+
+#: includes/class-blocks.php:142
+msgid "Recipes in one category as a list of cards."
+msgstr ""
+
+#: includes/class-card.php:92
+msgid "Preparation"
+msgstr ""
+
+#: includes/class-card.php:92
+msgid "Cooking"
+msgstr ""
+
+#: includes/class-card.php:92
+msgid "Resting"
+msgstr ""
+
+#: includes/class-card.php:96
+#: templates/tiles.php:52
+msgid "Kitchen time"
+msgstr ""
+
+#. translators: %s: serving size, for example "250 g"
+#: includes/class-card.php:142
+#, php-format
+msgid "Nutrition per %s (estimate)"
+msgstr ""
+
+#: includes/class-card.php:144
+msgid "Nutrition per serving (estimate)"
+msgstr ""
+
+#: includes/class-card.php:146
+msgid "Nutrition for the whole recipe (estimate)"
+msgstr ""
+
+#: includes/class-card.php:146
+msgid "Nutrition (estimate)"
+msgstr ""
+
+#: includes/class-classification.php:16
+msgid "Dishes"
+msgstr ""
+
+#: includes/class-classification.php:16
+msgid "Dish"
+msgstr ""
+
+#: includes/class-classification.php:17
+msgid "Cuisines"
+msgstr ""
+
+#: includes/class-classification.php:17
+#: templates/tiles.php:53
+msgid "Cuisine"
+msgstr ""
+
+#: includes/class-classification.php:18
+msgid "Diets"
+msgstr ""
+
+#: includes/class-classification.php:18
+msgid "Diet"
+msgstr ""
+
+#: includes/class-classification.php:25
+msgid "Invalid recipe classification."
+msgstr ""
+
+#: includes/class-classification.php:29
+msgid "You cannot assign this recipe classification."
+msgstr ""
+
+#: includes/class-classification.php:30
+msgid "Too many classification terms."
+msgstr ""
+
+#: includes/class-classification.php:34
+msgid "Choose an existing term in the correct recipe field."
+msgstr ""
+
+#: includes/class-content.php:19
+msgid "Edit recipe"
+msgstr ""
+
+#: includes/class-content.php:20
+msgid "New recipe"
+msgstr ""
+
+#: includes/class-content.php:21
+#: includes/class-import.php:546
+msgid "View recipe"
+msgstr ""
+
+#: includes/class-content.php:22
+#: includes/class-search.php:220
+msgid "Search recipes"
+msgstr ""
+
+#: includes/class-content.php:23
+msgid "No recipes found."
+msgstr ""
+
+#: includes/class-content.php:38
+msgid "Add dish"
+msgstr ""
+
+#: includes/class-content.php:38
+msgid "Edit dish"
+msgstr ""
+
+#: includes/class-content.php:38
+msgid "Update dish"
+msgstr ""
+
+#: includes/class-content.php:38
+msgid "Search dishes"
+msgstr ""
+
+#: includes/class-content.php:38
+msgid "Parent dish"
+msgstr ""
+
+#: includes/class-content.php:38
+msgid "No dishes found."
+msgstr ""
+
+#: includes/class-content.php:39
+msgid "Add cuisine"
+msgstr ""
+
+#: includes/class-content.php:39
+msgid "Edit cuisine"
+msgstr ""
+
+#: includes/class-content.php:39
+msgid "Update cuisine"
+msgstr ""
+
+#: includes/class-content.php:39
+msgid "Search cuisines"
+msgstr ""
+
+#: includes/class-content.php:39
+msgid "Parent cuisine"
+msgstr ""
+
+#: includes/class-content.php:39
+msgid "No cuisines found."
+msgstr ""
+
+#: includes/class-content.php:40
+msgid "Add diet"
+msgstr ""
+
+#: includes/class-content.php:40
+msgid "Edit diet"
+msgstr ""
+
+#: includes/class-content.php:40
+msgid "Update diet"
+msgstr ""
+
+#: includes/class-content.php:40
+msgid "Search diets"
+msgstr ""
+
+#: includes/class-content.php:40
+msgid "Parent diet"
+msgstr ""
+
+#: includes/class-content.php:40
+msgid "No diets found."
+msgstr ""
+
+#: includes/class-editor.php:41
+msgid "Recipe card"
+msgstr ""
+
+#: includes/class-editor.php:105
+#: includes/class-ingredients.php:28
+msgid "Ingredient"
+msgstr ""
+
+#: includes/class-editor.php:108
+#: includes/class-editor.php:136
+#: includes/import/class-import-page.php:226
+msgid "Amount"
+msgstr ""
+
+#: includes/class-editor.php:109
+#: includes/class-editor.php:136
+msgid "Unit"
+msgstr ""
+
+#: includes/class-editor.php:110
+#: includes/class-editor.php:136
+msgid "Name in this recipe"
+msgstr ""
+
+#: includes/class-editor.php:111
+#: includes/class-editor.php:136
+msgid "Preparation / note"
+msgstr ""
+
+#: includes/class-editor.php:112
+#: includes/class-editor.php:136
+msgid "Library ingredient"
+msgstr ""
+
+#: includes/class-editor.php:118
+msgid "Remove ingredient"
+msgstr ""
+
+#: includes/class-editor.php:120
+msgid "Optional (left out of nutrition estimates)"
+msgstr ""
+
+#: includes/class-editor.php:122
+#: includes/class-editor.php:161
+msgid "More options"
+msgstr ""
+
+#: includes/class-editor.php:124
+msgid "With several library ingredients"
+msgstr ""
+
+#: includes/class-editor.php:124
+msgid "All of them"
+msgstr ""
+
+#: includes/class-editor.php:124
+msgid "Alternatives (one of them)"
+msgstr ""
+
+#: includes/class-editor.php:125
+msgid "Edible weight in grams (optional)"
+msgstr ""
+
+#: includes/class-editor.php:126
+msgid "Product name for nutrition (optional)"
+msgstr ""
+
+#: includes/class-editor.php:132
+msgid "Ingredient group"
+msgstr ""
+
+#: includes/class-editor.php:134
+msgid "Group title (optional)"
+msgstr ""
+
+#: includes/class-editor.php:135
+msgid "Remove group"
+msgstr ""
+
+#: includes/class-editor.php:139
+#: includes/class-ingredients.php:30
+msgid "Add ingredient"
+msgstr ""
+
+#: includes/class-editor.php:145
+msgid "Step"
+msgstr ""
+
+#: includes/class-editor.php:148
+msgid "Instructions"
+msgstr ""
+
+#: includes/class-editor.php:149
+msgid "Remove step"
+msgstr ""
+
+#: includes/class-editor.php:151
+msgid "Section (optional)"
+msgstr ""
+
+#: includes/class-editor.php:153
+msgid "Timer"
+msgstr ""
+
+#: includes/class-editor.php:154
+msgid "Hours"
+msgstr ""
+
+#: includes/class-editor.php:154
+msgid "h"
+msgstr ""
+
+#: includes/class-editor.php:155
+msgid "Minutes"
+msgstr ""
+
+#: includes/class-editor.php:155
+msgid "min"
+msgstr ""
+
+#: includes/class-editor.php:156
+msgid "Seconds"
+msgstr ""
+
+#: includes/class-editor.php:156
+msgid "s"
+msgstr ""
+
+#: includes/class-editor.php:159
+msgid "Choose image"
+msgstr ""
+
+#: includes/class-editor.php:159
+msgid "Remove image"
+msgstr ""
+
+#: includes/class-editor.php:162
+msgid "Step title (optional)"
+msgstr ""
+
+#: includes/class-editor.php:163
+msgid "Tip (optional)"
+msgstr ""
+
+#: includes/class-editor.php:164
+msgid "Formatted instructions (optional HTML)"
+msgstr ""
+
+#: includes/class-editor.php:164
+msgid "Shown instead of the plain instructions. Links and emphasis are allowed."
+msgstr ""
+
+#: includes/class-editor.php:170
+#: includes/class-editor.php:173
+msgid "Question"
+msgstr ""
+
+#: includes/class-editor.php:170
+msgid "Nutrient"
+msgstr ""
+
+#: includes/class-editor.php:174
+msgid "Answer"
+msgstr ""
+
+#: includes/class-editor.php:177
+msgid "Nutrient (e.g. Calories)"
+msgstr ""
+
+#: includes/class-editor.php:178
+msgid "Value with unit (e.g. 320 kcal)"
+msgstr ""
+
+#: includes/class-editor.php:180
+#: assets/editor.js:40
+msgid "Remove"
+msgstr ""
+
+#: includes/class-editor.php:204
+msgid "The introduction and the main photo stay in the editor above. Kitchen time is preparation plus cooking; resting and chilling are shown separately."
+msgstr ""
+
+#: includes/class-editor.php:205
+msgid "Open the ingredient library"
+msgstr ""
+
+#: includes/class-editor.php:208
+msgid "Details"
+msgstr ""
+
+#: includes/class-editor.php:210
+#: templates/card.php:50
+#: templates/card.php:78
+#: templates/tiles.php:54
+msgid "Servings"
+msgstr ""
+
+#: includes/class-editor.php:211
+msgid "Servings unit"
+msgstr ""
+
+#: includes/class-editor.php:211
+msgid "e.g. portions"
+msgstr ""
+
+#: includes/class-editor.php:212
+msgid "Preparation (minutes)"
+msgstr ""
+
+#: includes/class-editor.php:213
+msgid "Cooking (minutes)"
+msgstr ""
+
+#: includes/class-editor.php:214
+msgid "Resting / chilling (minutes)"
+msgstr ""
+
+#: includes/class-editor.php:215
+#: templates/card.php:51
+msgid "Difficulty"
+msgstr ""
+
+#: includes/class-editor.php:216
+#: includes/class-onboarding.php:139
+msgid "Easy"
+msgstr ""
+
+#: includes/class-editor.php:216
+msgid "Medium"
+msgstr ""
+
+#: includes/class-editor.php:216
+msgid "Hard"
+msgstr ""
+
+#: includes/class-editor.php:217
+#: includes/class-import.php:653
+msgid "Units used in this recipe"
+msgstr ""
+
+#: includes/class-editor.php:218
+#: includes/class-import.php:654
+msgid "As written"
+msgstr ""
+
+#: includes/class-editor.php:218
+#: includes/class-import.php:654
+#: templates/card.php:86
+msgid "Metric"
+msgstr ""
+
+#: includes/class-editor.php:218
+#: includes/class-import.php:654
+msgid "US cups and spoons"
+msgstr ""
+
+#: includes/class-editor.php:223
+msgid "Short summary"
+msgstr ""
+
+#: includes/class-editor.php:224
+msgid "Video"
+msgstr ""
+
+#: includes/class-editor.php:224
+msgid "YouTube or Vimeo address, or a video file from the media library. The player loads only after a click."
+msgstr ""
+
+#: includes/class-editor.php:227
+#: includes/class-ingredients.php:29
+#: templates/card.php:76
+msgid "Ingredients"
+msgstr ""
+
+#: includes/class-editor.php:230
+msgid "Add ingredient group"
+msgstr ""
+
+#: includes/class-editor.php:233
+#: templates/card.php:119
+msgid "Method"
+msgstr ""
+
+#: includes/class-editor.php:236
+msgid "Add step"
+msgstr ""
+
+#: includes/class-editor.php:239
+msgid "More information"
+msgstr ""
+
+#: includes/class-editor.php:241
+msgid "Notes (HTML allowed)"
+msgstr ""
+
+#: includes/class-editor.php:242
+msgid "Equipment (one per line)"
+msgstr ""
+
+#: includes/class-editor.php:246
+msgid "Nutrition"
+msgstr ""
+
+#: includes/class-editor.php:248
+msgid "Values refer to"
+msgstr ""
+
+#: includes/class-editor.php:249
+msgid "Not specified"
+msgstr ""
+
+#: includes/class-editor.php:249
+msgid "One serving"
+msgstr ""
+
+#: includes/class-editor.php:249
+msgid "The whole recipe"
+msgstr ""
+
+#: includes/class-editor.php:253
+msgid "Serving size (optional, e.g. 250 g)"
+msgstr ""
+
+#: includes/class-editor.php:263
+msgid "Add nutrient"
+msgstr ""
+
+#: includes/class-editor.php:266
+#: templates/card.php:166
+msgid "Questions and answers"
+msgstr ""
+
+#: includes/class-editor.php:269
+msgid "Add question"
+msgstr ""
+
+#: includes/class-editor.php:294
+msgid "The recipe card was not saved because the form arrived incomplete. The server may limit the number of fields (max_input_vars)."
+msgstr ""
+
+#. translators: %s: reason
+#: includes/class-editor.php:302
+#: includes/class-editor.php:317
+#, php-format
+msgid "The recipe card was not saved: %s"
+msgstr ""
+
+#: includes/class-editor.php:308
+msgid "Invalid equipment list."
+msgstr ""
+
+#: includes/class-editor.php:321
+msgid "The recipe card could not be saved. Please try again."
+msgstr ""
+
+#: includes/class-editor.php:324
+msgid "The recipe classification could not be saved. Please try again."
+msgstr ""
+
+#: includes/class-frontend.php:90
+msgid "Ingredients and method"
+msgstr ""
+
+#: includes/class-frontend.php:106
+msgid "Jump to recipe"
+msgstr ""
+
+#. translators: 1: ingredients ticked off, 2: all ingredients
+#: includes/class-frontend.php:129
+#, php-format
+msgid "%1$d of %2$d ready"
+msgstr ""
+
+#. translators: %d: number of ingredients
+#. translators: %d: number
+#: includes/class-frontend.php:131
+#: includes/class-import.php:631
+#: templates/card.php:110
+#, php-format
+msgid "%d ingredients"
+msgstr ""
+
+#: includes/class-frontend.php:132
+msgid "Shopping list copied"
+msgstr ""
+
+#: includes/class-frontend.php:133
+msgid "Copy the shopping list:"
+msgstr ""
+
+#: includes/class-frontend.php:134
+msgid "Link copied"
+msgstr ""
+
+#: includes/class-frontend.php:135
+msgid "Copy this link:"
+msgstr ""
+
+#. translators: %s: timer duration, for example 8:00
+#. translators: %s: duration, for example 8:00
+#: includes/class-frontend.php:137
+#: templates/card.php:138
+#, php-format
+msgid "Start timer · %s"
+msgstr ""
+
+#. translators: %s: time left, for example 7:59
+#: includes/class-frontend.php:139
+#, php-format
+msgid "%s · tap to stop"
+msgstr ""
+
+#: includes/class-frontend.php:140
+msgid "Done! Tap to reset"
+msgstr ""
+
+#: includes/class-frontend.php:141
+msgid "Cook mode on"
+msgstr ""
+
+#: includes/class-frontend.php:142
+#: templates/card.php:63
+msgid "Cook mode"
+msgstr ""
+
+#: includes/class-frontend.php:143
+msgid "Choose a star rating first."
+msgstr ""
+
+#: includes/class-frontend.php:144
+msgid "Sending…"
+msgstr ""
+
+#: includes/class-frontend.php:145
+#: templates/card.php:217
+msgid "Thank you! Your review will appear after moderation."
+msgstr ""
+
+#: includes/class-frontend.php:146
+#: includes/class-ratings.php:199
+#: includes/class-ratings.php:201
+msgid "Your review could not be saved."
+msgstr ""
+
+#: includes/class-frontend.php:147
+#: includes/class-ratings.php:371
+msgid "Newer reviews"
+msgstr ""
+
+#: includes/class-frontend.php:148
+#: includes/class-ratings.php:379
+msgid "Older reviews"
+msgstr ""
+
+#. translators: %d: page number
+#: includes/class-frontend.php:150
+#: includes/class-ratings.php:376
+#, php-format
+msgid "Page %d"
+msgstr ""
+
+#. translators: %d: number of stars
+#: includes/class-frontend.php:152
+#: includes/class-ratings.php:335
+#: templates/card.php:195
+#: templates/card.php:226
+#, php-format
+msgid "%d star"
+msgid_plural "%d stars"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-import.php:66
+msgid "Calories"
+msgstr ""
+
+#: includes/class-import.php:66
+msgid "Carbohydrates"
+msgstr ""
+
+#: includes/class-import.php:66
+msgid "Protein"
+msgstr ""
+
+#: includes/class-import.php:67
+msgid "Fat"
+msgstr ""
+
+#: includes/class-import.php:67
+msgid "Saturated fat"
+msgstr ""
+
+#: includes/class-import.php:67
+#: includes/class-onboarding.php:130
+msgid "Sugar"
+msgstr ""
+
+#: includes/class-import.php:68
+msgid "Fiber"
+msgstr ""
+
+#: includes/class-import.php:68
+msgid "Sodium"
+msgstr ""
+
+#: includes/class-import.php:68
+msgid "Cholesterol"
+msgstr ""
+
+#: includes/class-import.php:181
+msgid "Choose a post that contains a recipe from another recipe plugin."
+msgstr ""
+
+#: includes/class-import.php:184
+#: includes/import/class-import-create.php:73
+#: includes/import/class-import-tasty.php:47
+#: includes/import/class-import-wprm.php:63
+#: includes/import/class-import-wpzoom.php:69
+#: includes/import/class-import-wpzoom.php:72
+msgid "No recipe card found in this post."
+msgstr ""
+
+#: includes/class-import.php:190
+#: includes/import/class-import-cooked.php:51
+#: includes/import/class-import-delicious.php:43
+msgid "The recipe has an unsupported format."
+msgstr ""
+
+#. translators: %d: number of ratings
+#: includes/class-import.php:206
+#, php-format
+msgid "%d star rating is stored outside the comments and cannot be moved."
+msgid_plural "%d star ratings are stored outside the comments and cannot be moved."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of links
+#: includes/class-import.php:209
+#, php-format
+msgid "%d shop link from the recipe card is not moved."
+msgid_plural "%d shop links from the recipe card are not moved."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-import.php:221
+msgid "The original unit system is unknown, so amounts will not be converted between metric and US. Choose it if you know it."
+msgstr ""
+
+#: includes/class-import.php:230
+msgid "The notes were too long and were left out."
+msgstr ""
+
+#: includes/class-import.php:245
+msgid "The recipe has too many ingredient groups."
+msgstr ""
+
+#: includes/class-import.php:255
+#: includes/class-model.php:91
+msgid "The recipe has too many ingredients."
+msgstr ""
+
+#. translators: %s: ingredient name
+#: includes/class-import.php:258
+#, php-format
+msgid "“%s” matches more than one library ingredient. Fix the aliases first."
+msgstr ""
+
+#: includes/class-import.php:271
+msgid "The recipe has too many steps."
+msgstr ""
+
+#: includes/class-import.php:284
+msgid "The recipe has no ingredients or no steps."
+msgstr ""
+
+#: includes/class-import.php:298
+#: includes/class-import.php:523
+#: includes/import/class-import-page.php:159
+msgid "Administrator access is required."
+msgstr ""
+
+#: includes/class-import.php:299
+msgid "This post has already been converted."
+msgstr ""
+
+#: includes/class-import.php:303
+#: includes/import/class-import-page.php:162
+msgid "The post or recipe changed after the preview. Review it again."
+msgstr ""
+
+#: includes/class-import.php:308
+msgid "The original address cannot be kept."
+msgstr ""
+
+#: includes/class-import.php:328
+msgid "The undo record could not be saved, so nothing was changed."
+msgstr ""
+
+#: includes/class-import.php:335
+msgid "The conversion failed and was undone."
+msgstr ""
+
+#: includes/class-import.php:529
+msgid "The conversion could not be undone automatically, because the recipe was edited afterwards."
+msgstr ""
+
+#: includes/class-import.php:531
+msgid "Unknown action."
+msgstr ""
+
+#: includes/class-import.php:546
+msgid "The post is now a recipe. Its address, date, author, comments and picture are unchanged."
+msgstr ""
+
+#: includes/class-import.php:547
+msgid "The conversion was undone and the original post restored."
+msgstr ""
+
+#: includes/class-import.php:549
+#: includes/class-import.php:603
+msgid "Confirm that you have a fresh database backup first."
+msgstr ""
+
+#: includes/class-import.php:550
+msgid "The conversion could not be undone automatically, because the recipe was edited afterwards. Restore it from your backup if needed."
+msgstr ""
+
+#: includes/class-import.php:554
+msgid "The conversion failed."
+msgstr ""
+
+#. translators: %s: list of recipe plugins
+#: includes/class-import.php:565
+msgid "Switch from another recipe plugin"
+msgstr ""
+
+#. translators: %s: list of recipe plugins
+#: includes/class-import.php:565
+#, php-format
+msgid "Converts recipes from %s. The address, date, author, comments, star ratings and picture stay. The other plugin’s data is not changed, and every conversion can be undone."
+msgstr ""
+
+#: includes/class-import.php:566
+msgid "Recipes found"
+msgstr ""
+
+#: includes/class-import.php:567
+msgid "No recipes from other recipe plugins were found."
+msgstr ""
+
+#: includes/class-import.php:569
+msgid "Post"
+msgstr ""
+
+#: includes/class-import.php:569
+msgid "Plugin"
+msgstr ""
+
+#: includes/class-import.php:569
+msgid "Status"
+msgstr ""
+
+#: includes/class-import.php:572
+#: includes/import/class-import-page.php:208
+msgid "Preview"
+msgstr ""
+
+#: includes/class-import.php:581
+msgid "Converted recipes"
+msgstr ""
+
+#: includes/class-import.php:585
+msgid "Undo conversion"
+msgstr ""
+
+#. translators: 1: posts done, 2: all posts
+#: includes/class-import.php:600
+#, php-format
+msgid "%1$d of %2$d"
+msgstr ""
+
+#: includes/class-import.php:601
+msgid "Converted"
+msgstr ""
+
+#: includes/class-import.php:601
+msgid "Restored"
+msgstr ""
+
+#: includes/class-import.php:601
+msgid "Skipped"
+msgstr ""
+
+#: includes/class-import.php:602
+msgid "Stopped."
+msgstr ""
+
+#: includes/class-import.php:602
+msgid "Finished. Reload the page to see the result."
+msgstr ""
+
+#: includes/class-import.php:603
+msgid "The request failed. Try again."
+msgstr ""
+
+#: includes/class-import.php:606
+msgid "Undo all conversions"
+msgstr ""
+
+#: includes/class-import.php:606
+msgid "Convert all"
+msgstr ""
+
+#: includes/class-import.php:608
+msgid "Recipes with problems are skipped; convert them one by one from their preview."
+msgstr ""
+
+#: includes/class-import.php:609
+#: includes/class-import.php:655
+msgid "I have a fresh backup of the database."
+msgstr ""
+
+#: includes/class-import.php:610
+msgid "Stop"
+msgstr ""
+
+#: includes/class-import.php:616
+#: includes/import/class-import-page.php:219
+msgid "All posts"
+msgstr ""
+
+#. translators: %s: post title
+#. translators: %s: recipe title
+#: includes/class-import.php:622
+#: includes/import/class-import-page.php:221
+#, php-format
+msgid "Preview: %s"
+msgstr ""
+
+#. translators: %s: recipe plugin name
+#: includes/class-import.php:624
+#, php-format
+msgid "From: %s"
+msgstr ""
+
+#: includes/class-import.php:625
+#: includes/import/class-import-page.php:222
+msgid "Nothing has been changed yet."
+msgstr ""
+
+#. translators: %d: number
+#. translators: %d: number of steps
+#: includes/class-import.php:633
+#: includes/import/class-import-page.php:230
+#, php-format
+msgid "%d step"
+msgid_plural "%d steps"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number
+#: includes/class-import.php:635
+#, php-format
+msgid "%d star rating"
+msgid_plural "%d star ratings"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number
+#: includes/class-import.php:638
+#, php-format
+msgid "%d shop link"
+msgid_plural "%d shop links"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-import.php:641
+#: includes/import/class-import-page.php:226
+msgid "Ingredient in the recipe"
+msgstr ""
+
+#: includes/class-import.php:644
+msgid "new"
+msgstr ""
+
+#: includes/class-import.php:650
+msgid "Convert"
+msgstr ""
+
+#: includes/class-import.php:656
+msgid "Convert to recipe"
+msgstr ""
+
+#: includes/class-ingredients.php:31
+msgid "Edit ingredient"
+msgstr ""
+
+#: includes/class-ingredients.php:32
+msgid "Update ingredient"
+msgstr ""
+
+#: includes/class-ingredients.php:33
+msgid "Search ingredients"
+msgstr ""
+
+#: includes/class-ingredients.php:34
+#: assets/editor.js:75
+msgid "No ingredients found."
+msgstr ""
+
+#: includes/class-ingredients.php:80
+msgid "This ingredient or alias already exists in the library."
+msgstr ""
+
+#: includes/class-ingredients.php:87
+#: includes/class-rest.php:66
+msgid "Invalid ingredient name."
+msgstr ""
+
+#: includes/class-ingredients.php:89
+msgid "This name or alias belongs to more than one library ingredient."
+msgstr ""
+
+#: includes/class-ingredients.php:91
+msgid "Choose an ingredient from the library."
+msgstr ""
+
+#: includes/class-ingredients.php:111
+msgid "Aliases (one per line)"
+msgstr ""
+
+#: includes/class-ingredients.php:112
+msgid "Other names for the same ingredient, for example singular and plural forms. An alias cannot belong to two ingredients."
+msgstr ""
+
+#: includes/class-ingredients.php:134
+msgid "Aliases were not saved: one of them already belongs to another ingredient."
+msgstr ""
+
+#: includes/class-listing.php:18
+#: includes/class-listing.php:19
+msgid "Cards"
+msgstr ""
+
+#: includes/class-listing.php:24
+#: includes/class-listing.php:25
+msgid "Newest first"
+msgstr ""
+
+#: includes/class-listing.php:24
+msgid "A–Z"
+msgstr ""
+
+#: includes/class-listing.php:104
+msgid "serving"
+msgid_plural "servings"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-model.php:30
+msgid "Recipe text has an invalid format."
+msgstr ""
+
+#: includes/class-model.php:32
+msgid "Recipe text is too long."
+msgstr ""
+
+#: includes/class-model.php:37
+msgid "A recipe quantity or time is out of range."
+msgstr ""
+
+#: includes/class-model.php:42
+msgid "The recipe has too many rows."
+msgstr ""
+
+#: includes/class-model.php:48
+msgid "Each recipe row needs a unique identifier."
+msgstr ""
+
+#: includes/class-model.php:65
+msgid "The recipe contains unknown fields."
+msgstr ""
+
+#: includes/class-model.php:70
+msgid "Unsupported unit system."
+msgstr ""
+
+#: includes/class-model.php:74
+msgid "Invalid nutrition mode."
+msgstr ""
+
+#: includes/class-model.php:78
+msgid "Invalid nutrition basis."
+msgstr ""
+
+#: includes/class-model.php:85
+#: includes/class-model.php:86
+msgid "Invalid ingredient group."
+msgstr ""
+
+#: includes/class-model.php:89
+#: includes/class-model.php:90
+msgid "Invalid ingredient row."
+msgstr ""
+
+#: includes/class-model.php:95
+msgid "Choose an existing ingredient from the library."
+msgstr ""
+
+#: includes/class-model.php:98
+msgid "Each ingredient must be linked to the ingredient library."
+msgstr ""
+
+#: includes/class-model.php:100
+msgid "Ingredient name cannot be empty."
+msgstr ""
+
+#: includes/class-model.php:102
+msgid "Invalid ingredient relationship."
+msgstr ""
+
+#: includes/class-model.php:104
+msgid "Invalid optional ingredient flag."
+msgstr ""
+
+#: includes/class-model.php:124
+#: includes/class-model.php:125
+msgid "Invalid method step."
+msgstr ""
+
+#: includes/class-model.php:128
+msgid "A method step cannot be empty."
+msgstr ""
+
+#: includes/class-model.php:130
+msgid "A method image is not a valid image."
+msgstr ""
+
+#: includes/class-model.php:131
+msgid "Formatted method text is too long."
+msgstr ""
+
+#: includes/class-model.php:144
+msgid "Recipe notes are too long."
+msgstr ""
+
+#: includes/class-model.php:146
+msgid "Use a YouTube or Vimeo address, or a video file from this site."
+msgstr ""
+
+#: includes/class-model.php:153
+#: includes/class-model.php:154
+msgid "Invalid nutrition row."
+msgstr ""
+
+#: includes/class-model.php:158
+#: includes/class-model.php:159
+msgid "Invalid FAQ row."
+msgstr ""
+
+#: includes/class-onboarding.php:37
+msgid "Open the sample recipe"
+msgstr ""
+
+#: includes/class-onboarding.php:38
+msgid "Create a sample recipe"
+msgstr ""
+
+#: includes/class-onboarding.php:39
+msgid "Publish your first recipe"
+msgstr ""
+
+#: includes/class-onboarding.php:39
+msgid "Write a short introduction, then fill in the card: ingredients from the library, steps, times. Not sure where to start? Open a sample recipe and look around."
+msgstr ""
+
+#. translators: %d: number of recipes found in other recipe plugins
+#: includes/class-onboarding.php:43
+#, php-format
+msgid "We found %d recipe from another recipe plugin. Move it here with its ratings and images; the original stays until you remove it."
+msgid_plural "We found %d recipes from another recipe plugin. Move them here with their ratings and images; the originals stay until you remove them."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-onboarding.php:44
+msgid "Bring your recipes over"
+msgstr ""
+
+#: includes/class-onboarding.php:44
+msgid "Open import"
+msgstr ""
+
+#: includes/class-onboarding.php:47
+msgid "Match your site’s colours"
+msgstr ""
+
+#: includes/class-onboarding.php:47
+msgid "Pick the accent colour of the recipe card so it fits your theme."
+msgstr ""
+
+#: includes/class-onboarding.php:48
+msgid "Show recipes to your readers"
+msgstr ""
+
+#: includes/class-onboarding.php:48
+msgid "Put a recipe grid or the recipe search on a page. In the block editor click + and type “recipe”; in other editors paste a shortcode:"
+msgstr ""
+
+#: includes/class-onboarding.php:66
+msgid "Show the “Get started” checklist"
+msgstr ""
+
+#: includes/class-onboarding.php:69
+msgid "Get started"
+msgstr ""
+
+#. translators: 1: steps done, 2: all steps
+#: includes/class-onboarding.php:71
+#, php-format
+msgid "%1$d of %2$d done"
+msgstr ""
+
+#: includes/class-onboarding.php:76
+msgid "Done"
+msgstr ""
+
+#: includes/class-onboarding.php:94
+msgid "Hide this checklist"
+msgstr ""
+
+#: includes/class-onboarding.php:112
+#: includes/class-onboarding.php:150
+msgid "The sample recipe could not be created."
+msgstr ""
+
+#: includes/class-onboarding.php:122
+msgid "Fluffy pancakes (sample)"
+msgstr ""
+
+#: includes/class-onboarding.php:123
+msgid "This is a sample recipe. Write a few sentences about the dish here: where it comes from, what makes it good, a tip or two. The recipe card below shows the ingredients and steps. Delete this draft when you no longer need it."
+msgstr ""
+
+#: includes/class-onboarding.php:127
+msgid "Wheat flour"
+msgstr ""
+
+#: includes/class-onboarding.php:128
+msgid "Egg"
+msgstr ""
+
+#: includes/class-onboarding.php:129
+msgid "Milk"
+msgstr ""
+
+#: includes/class-onboarding.php:131
+msgid "Butter"
+msgstr ""
+
+#: includes/class-onboarding.php:140
+msgid "Soft, thick pancakes ready in 25 minutes."
+msgstr ""
+
+#: includes/class-onboarding.php:143
+msgid "Whisk the flour, sugar, eggs and milk into a smooth batter."
+msgstr ""
+
+#: includes/class-onboarding.php:144
+msgid "Melt the butter in a frying pan and stir half of it into the batter."
+msgstr ""
+
+#: includes/class-onboarding.php:145
+msgid "Fry small pancakes for about 2 minutes on each side, until golden."
+msgstr ""
+
+#: includes/class-privacy.php:21
+#: includes/class-privacy.php:48
+#: includes/class-ratings.php:89
+msgid "Recipe ratings"
+msgstr ""
+
+#: includes/class-privacy.php:52
+#: includes/class-search.php:186
+msgid "Rating"
+msgstr ""
+
+#: includes/class-privacy.php:53
+msgid "Tags"
+msgstr ""
+
+#: includes/class-privacy.php:54
+#: includes/class-ratings.php:351
+#: templates/card.php:235
+msgid "Your review"
+msgstr ""
+
+#: includes/class-privacy.php:55
+msgid "Date"
+msgstr ""
+
+#: includes/class-privacy.php:68
+msgid "Suggested text for recipe ratings (PMS Pretty Recipes):"
+msgstr ""
+
+#: includes/class-privacy.php:69
+msgid "Suggested text:"
+msgstr ""
+
+#: includes/class-privacy.php:70
+msgid "When you rate a recipe, we store your stars, your review, the name you give and, if you enter it, your e-mail address. Your name, stars and review are published under the recipe. Your e-mail address is never shown; we use it only to recognise a second rating of the same recipe. We do not store your IP address or browser details with a rating. Ratings are kept until you or we delete them. You can ask us to export or erase your ratings."
+msgstr ""
+
+#: includes/class-privacy.php:77
+msgid "Your name and review are published. Your e-mail address is never shown."
+msgstr ""
+
+#: includes/class-ratings.php:30
+msgid "Made it as written"
+msgstr ""
+
+#: includes/class-ratings.php:31
+msgid "Made it with changes"
+msgstr ""
+
+#: includes/class-ratings.php:32
+msgid "Would make it again"
+msgstr ""
+
+#: includes/class-ratings.php:110
+#: includes/class-ratings.php:160
+#: includes/class-ratings.php:287
+msgid "This recipe is not accepting ratings."
+msgstr ""
+
+#: includes/class-ratings.php:112
+msgid "This review cannot be submitted."
+msgstr ""
+
+#: includes/class-ratings.php:116
+msgid "Refresh the page and try again."
+msgstr ""
+
+#: includes/class-ratings.php:118
+msgid "Submit the review from this website."
+msgstr ""
+
+#: includes/class-ratings.php:119
+#: templates/card.php:247
+msgid "Sign in to leave a review."
+msgstr ""
+
+#: includes/class-ratings.php:157
+#: includes/class-ratings.php:159
+msgid "Choose a rating and write a short comment."
+msgstr ""
+
+#: includes/class-ratings.php:167
+msgid "Enter a valid name and e-mail address."
+msgstr ""
+
+#: includes/class-ratings.php:170
+msgid "Enter your name and a valid e-mail address."
+msgstr ""
+
+#: includes/class-ratings.php:172
+msgid "Please try again later."
+msgstr ""
+
+#: includes/class-ratings.php:175
+msgid "Please try again."
+msgstr ""
+
+#: includes/class-ratings.php:190
+msgid "You have already rated this recipe."
+msgstr ""
+
+#: includes/class-ratings.php:281
+msgid "Anonymous"
+msgstr ""
+
+#: includes/class-ratings.php:332
+#: templates/card.php:222
+msgid "Your rating"
+msgstr ""
+
+#: includes/class-ratings.php:337
+#: templates/card.php:230
+msgid "How did it go?"
+msgstr ""
+
+#: includes/class-ratings.php:349
+#: templates/card.php:243
+msgid "Send review"
+msgstr ""
+
+#: includes/class-rest.php:42
+msgid "Invalid ingredient search."
+msgstr ""
+
+#: includes/class-rest.php:69
+msgid "You have added many ingredients in a short time. Try again in an hour."
+msgstr ""
+
+#: includes/class-search.php:121
+msgid "Invalid recipe search."
+msgstr ""
+
+#: includes/class-search.php:163
+msgid "Search recipes…"
+msgstr ""
+
+#: includes/class-search.php:164
+msgid "Search"
+msgstr ""
+
+#. translators: %s: what the visitor typed
+#: includes/class-search.php:183
+#, php-format
+msgid "See all results for “%s”"
+msgstr ""
+
+#: includes/class-search.php:184
+msgid "No recipes found. Try a different word."
+msgstr ""
+
+#. translators: %d: number of recipes
+#: includes/class-search.php:196
+#, php-format
+msgid "%d recipe found"
+msgid_plural "%d recipes found"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-search.php:228
+msgid "Suggested recipes"
+msgstr ""
+
+#: includes/class-search.php:241
+msgid "A search field that suggests recipes while the visitor types."
+msgstr ""
+
+#. translators: %d: number of minutes
+#: includes/class-timing.php:16
+#, php-format
+msgid "%d min"
+msgstr ""
+
+#. translators: 1: hours, 2: minutes
+#: includes/class-timing.php:20
+#, php-format
+msgid "%1$d h %2$d min"
+msgstr ""
+
+#. translators: %d: number of hours
+#: includes/class-timing.php:22
+#, php-format
+msgid "%d h"
+msgstr ""
+
+#: includes/class-transfer.php:359
+msgid "The file was not recognised. Use a JSON file exported by PMS Pretty Recipes or a CSV file with the columns listed below."
+msgstr ""
+
+#. translators: %d: number of recipes
+#: includes/class-transfer.php:363
+#, php-format
+msgid "%d recipe moved to the trash."
+msgid_plural "%d recipes moved to the trash."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of recipes
+#: includes/class-transfer.php:371
+#, php-format
+msgid "%d recipe imported."
+msgid_plural "%d recipes imported."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: recipe titles
+#: includes/class-transfer.php:373
+#, php-format
+msgid "Skipped because they already exist: %s"
+msgstr ""
+
+#. translators: %s: recipe titles and reasons
+#: includes/class-transfer.php:376
+#, php-format
+msgid "Not imported: %s"
+msgstr ""
+
+#: includes/class-transfer.php:380
+msgid "Export and import a file"
+msgstr ""
+
+#: includes/class-transfer.php:381
+msgid "JSON keeps everything on the recipe cards and is best for backups and moving to another site. CSV opens in a spreadsheet."
+msgstr ""
+
+#: includes/class-transfer.php:384
+msgid "Export JSON"
+msgstr ""
+
+#: includes/class-transfer.php:384
+msgid "Export CSV"
+msgstr ""
+
+#: includes/class-transfer.php:388
+msgid "File to import"
+msgstr ""
+
+#: includes/class-transfer.php:388
+msgid "Choose a file"
+msgstr ""
+
+#: includes/class-transfer.php:388
+msgid "No file chosen"
+msgstr ""
+
+#. translators: %s: list of column names
+#: includes/class-transfer.php:390
+#, php-format
+msgid "CSV: first row with the columns %s. Ingredients and steps one per line; a line starting with # is a group title. Comma or semicolon."
+msgstr ""
+
+#: includes/class-transfer.php:391
+msgid "Import as drafts"
+msgstr ""
+
+#: includes/class-transfer.php:391
+msgid "Skip recipes whose title already exists"
+msgstr ""
+
+#: includes/class-transfer.php:391
+msgid "Download pictures from other sites"
+msgstr ""
+
+#: includes/class-transfer.php:392
+msgid "Import file"
+msgstr ""
+
+#: includes/class-transfer.php:396
+msgid "Recent imports"
+msgstr ""
+
+#: includes/class-transfer.php:401
+msgid "Undo import"
+msgstr ""
+
+#: includes/class-updater.php:127
+msgid "Invalid PMS update identifier."
+msgstr ""
+
+#: includes/class-updater.php:128
+msgid "The update package does not match the selected plugin."
+msgstr ""
+
+#: includes/class-updater.php:130
+msgid "The signed update manifest expired or changed. Refresh the plugin list."
+msgstr ""
+
+#: includes/class-updater.php:132
+msgid "Could not create a temporary update file."
+msgstr ""
+
+#: includes/class-updater.php:136
+msgid "The signed PMS update package could not be verified."
+msgstr ""
+
+#: includes/class-updater.php:147
+msgid "The server requires ZipArchive to verify PMS updates."
+msgstr ""
+
+#: includes/class-updater.php:149
+msgid "The update package is not a valid ZIP file."
+msgstr ""
+
+#: includes/class-updater.php:152
+msgid "The update package has an invalid file count."
+msgstr ""
+
+#: includes/class-updater.php:168
+msgid "The update package contains a disallowed path."
+msgstr ""
+
+#: includes/class-updater.php:174
+msgid "The extracted update package is too large."
+msgstr ""
+
+#: includes/class-updater.php:180
+msgid "The package is missing the main plugin file."
+msgstr ""
+
+#: includes/class-updater.php:184
+msgid "The package version does not match the signed manifest."
+msgstr ""
+
+#. translators: %s: recipe title
+#: includes/class-video.php:41
+#, php-format
+msgid "Play video: %s"
+msgstr ""
+
+#. translators: %s: video service name
+#: includes/class-video.php:46
+#, php-format
+msgid "The video is played by %s after you click."
+msgstr ""
+
+#: includes/import/class-import-create.php:73
+#: includes/import/class-import-tasty.php:47
+#: includes/import/class-import-wprm.php:63
+#: includes/import/class-import-wpzoom.php:69
+msgid "The post contains more than one recipe card. Convert it by hand."
+msgstr ""
+
+#: includes/import/class-import-create.php:76
+#: includes/import/class-import-tasty.php:49
+#: includes/import/class-import-wprm.php:65
+#: includes/import/class-import-wpzoom.php:70
+msgid "The recipe referenced by this post no longer exists."
+msgstr ""
+
+#: includes/import/class-import-page.php:140
+msgid "Enter the address of a page on this site."
+msgstr ""
+
+#: includes/import/class-import-page.php:143
+msgid "The page could not be read. It must be published and open to visitors."
+msgstr ""
+
+#: includes/import/class-import-page.php:145
+msgid "No recipe data was found on this page."
+msgstr ""
+
+#: includes/import/class-import-page.php:146
+msgid "The page contains more than one recipe; the first one is copied."
+msgstr ""
+
+#: includes/import/class-import-page.php:148
+msgid "Imported recipe"
+msgstr ""
+
+#: includes/import/class-import-page.php:153
+msgid "Ingredient amounts were split from the text automatically. Check them in the editor."
+msgstr ""
+
+#: includes/import/class-import-page.php:170
+msgid "The recipe could not be saved."
+msgstr ""
+
+#: includes/import/class-import-page.php:203
+msgid "Copy a recipe from a page"
+msgstr ""
+
+#: includes/import/class-import-page.php:204
+msgid "For any other recipe plugin: paste the address of a page on this site that shows a recipe. A new draft recipe is created from the recipe data the page publishes for search engines; the page itself is not changed."
+msgstr ""
+
+#: includes/import/class-import-page.php:207
+msgid "Page address"
+msgstr ""
+
+#: includes/import/class-import-page.php:234
+msgid "Create a draft recipe"
+msgstr ""
+
+#: includes/import/class-import-page.php:237
+msgid "Create draft"
+msgstr ""
+
+#: includes/import/class-import-wprm.php:72
+msgid "An invalid nutrition value was left out."
+msgstr ""
+
+#: includes/import/class-import-wprm.php:76
+#: includes/import/class-import-wprm.php:79
+msgid "The ingredient list has an unsupported format."
+msgstr ""
+
+#. translators: 1: average rating, 2: number of ratings
+#: templates/card.php:40
+#, php-format
+msgid "%1$s from %2$d rating"
+msgid_plural "%1$s from %2$d ratings"
+msgstr[0] ""
+msgstr[1] ""
+
+#: templates/card.php:62
+msgid "Print"
+msgstr ""
+
+#: templates/card.php:64
+msgid "Copy link"
+msgstr ""
+
+#: templates/card.php:65
+msgid "Save to Pinterest"
+msgstr ""
+
+#: templates/card.php:79
+msgid "Fewer servings"
+msgstr ""
+
+#: templates/card.php:81
+msgid "servings"
+msgstr ""
+
+#: templates/card.php:82
+msgid "More servings"
+msgstr ""
+
+#: templates/card.php:85
+msgid "Units"
+msgstr ""
+
+#: templates/card.php:87
+msgid "US"
+msgstr ""
+
+#: templates/card.php:101
+msgid "optional"
+msgstr ""
+
+#: templates/card.php:104
+msgid "Buy"
+msgstr ""
+
+#. translators: %d: number of ingredients
+#: templates/card.php:111
+msgid "Copy shopping list"
+msgstr ""
+
+#. translators: %d: step number
+#: templates/card.php:127
+#, php-format
+msgid "Mark step %d as done"
+msgstr ""
+
+#: templates/card.php:132
+msgid "Tip:"
+msgstr ""
+
+#: templates/card.php:152
+msgid "Notes"
+msgstr ""
+
+#: templates/card.php:154
+msgid "Equipment"
+msgstr ""
+
+#: templates/card.php:175
+msgid "Ratings and reviews"
+msgstr ""
+
+#. translators: %d: number of ratings
+#: templates/card.php:182
+#, php-format
+msgid "%d rating"
+msgid_plural "%d ratings"
+msgstr[0] ""
+msgstr[1] ""
+
+#: templates/card.php:205
+msgid "Review pages"
+msgstr ""
+
+#: templates/card.php:210
+msgid "No reviews yet."
+msgstr ""
+
+#: templates/card.php:238
+msgid "Name"
+msgstr ""
+
+#: templates/card.php:239
+msgid "E-mail (not published)"
+msgstr ""
+
+#: templates/card.php:244
+msgid "Reviews need JavaScript."
+msgstr ""
+
+#: templates/card.php:256
+msgid "More recipes"
+msgstr ""
+
+#: templates/card.php:266
+msgid "Powered by PMS"
+msgstr ""
+
+#: templates/teaser.php:24
+msgid "See the recipe"
+msgstr ""
+
+#: templates/tiles.php:28
+msgid "Filter recipes"
+msgstr ""
+
+#: templates/tiles.php:29
+#: assets/blocks.js:81
+msgid "All"
+msgstr ""
+
+#: templates/tiles.php:36
+msgid "No recipes here yet."
+msgstr ""
+
+#: templates/tiles.php:65
+msgid "Previous"
+msgstr ""
+
+#: templates/tiles.php:70
+msgid "Next"
+msgstr ""
+
+#: assets/blocks.js:34
+msgid "Type to search your recipes."
+msgstr ""
+
+#: assets/blocks.js:55
+msgid "Choose the recipe to show."
+msgstr ""
+
+#: assets/blocks.js:65
+msgid "Layout"
+msgstr ""
+
+#: assets/blocks.js:66
+msgid "Photo beside the text"
+msgstr ""
+
+#: assets/blocks.js:66
+msgid "Photo above the text"
+msgstr ""
+
+#: assets/blocks.js:95
+msgid "Look"
+msgstr ""
+
+#: assets/blocks.js:96
+#: assets/blocks.js:133
+msgid "Style"
+msgstr ""
+
+#: assets/blocks.js:97
+msgid "Columns"
+msgstr ""
+
+#: assets/blocks.js:98
+msgid "Show time, cuisine and servings"
+msgstr ""
+
+#: assets/blocks.js:101
+msgid "Use the page you are on (recipe archive and categories)"
+msgstr ""
+
+#: assets/blocks.js:102
+msgid "Number of recipes"
+msgstr ""
+
+#: assets/blocks.js:103
+msgid "Order"
+msgstr ""
+
+#: assets/blocks.js:107
+msgid "Page numbers below the list"
+msgstr ""
+
+#: assets/blocks.js:109
+msgid "Filter buttons above the list"
+msgstr ""
+
+#: assets/blocks.js:110
+msgid "None"
+msgstr ""
+
+#: assets/blocks.js:125
+msgid "Rounded"
+msgstr ""
+
+#: assets/blocks.js:126
+msgid "Pill"
+msgstr ""
+
+#: assets/blocks.js:127
+msgid "Square"
+msgstr ""
+
+#: assets/blocks.js:128
+msgid "Underline only"
+msgstr ""
+
+#: assets/blocks.js:134
+msgid "Placeholder text"
+msgstr ""
+
+#: assets/blocks.js:134
+msgid "Leave empty for “Search recipes…”."
+msgstr ""
+
+#: assets/blocks.js:135
+msgid "Button text"
+msgstr ""
+
+#: assets/blocks.js:136
+msgid "Number of suggestions"
+msgstr ""
+
+#: assets/blocks.js:137
+msgid "Show photos in suggestions"
+msgstr ""
+
+#: assets/editor.js:26
+msgid "Search the library…"
+msgstr ""
+
+#: assets/editor.js:26
+msgid "Search the ingredient library"
+msgstr ""
+
+#: assets/editor.js:71
+msgid "Show more results"
+msgstr ""
+
+#: assets/editor.js:73
+msgid "Add to the library:"
+msgstr ""
+
+#: assets/editor.js:85
+msgid "The request failed."
+msgstr ""
+
+#: assets/editor.js:150
+msgid "Choose a step image"
+msgstr ""
+
+#: assets/editor.js:175
+msgid "Remove this row? The change is applied when you save the recipe."
+msgstr ""
