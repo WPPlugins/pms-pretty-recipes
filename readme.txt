@@ -4,7 +4,7 @@ Tags: recipe, recipe card, food blog, ingredients, cooking
 Requires at least: 6.9
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 0.2.1
+Stable tag: 0.2.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -61,6 +61,9 @@ No. Recipes and the ingredient library stay in your database.
 4. Switching from another recipe plugin: preview each recipe, then convert one or all.
 
 == Changelog ==
+
+= 0.2.2 =
+* Maintenance release.
 
 = 0.2.1 =
 * Maintenance release.

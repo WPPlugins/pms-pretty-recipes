@@ -3,7 +3,7 @@
  * Plugin Name:       PMS Pretty Recipes
  * Plugin URI:        https://pmscripts.com/pretty-recipes/
  * Description:       Recipe cards with an ingredient library, scalable servings, metric and US units, cook mode and recipe structured data.
- * Version:           0.2.1
+ * Version:           0.2.2
  * Requires at least: 6.9
  * Requires PHP:      7.4
  * Author:            PMS
@@ -20,7 +20,7 @@ if (!defined('ABSPATH')) exit;
 
 require_once __DIR__ . '/includes/pms-admin-theme.php';
 
-const VERSION = '0.2.1';
+const VERSION = '0.2.2';
 const DISTRIBUTION_CHANNEL = 'wordpressorg';
 const PLUGIN_FILE = __FILE__;
 
